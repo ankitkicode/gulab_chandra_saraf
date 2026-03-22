@@ -19,7 +19,7 @@ const About = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-5xl md:text-7xl font-serif text-white mb-8 leading-tight drop-shadow-lg"
+            className="text-4xl md:text-7xl font-serif text-white mb-8 leading-tight drop-shadow-lg"
           >
             A Legacy of <br/>
             <span className="text-brand-gold italic">Uncompromising Trust</span>
@@ -49,7 +49,7 @@ const About = () => {
               <div className="absolute inset-0 border border-brand-gold/30 rounded-t-full transform translate-x-4 translate-y-4"></div>
               <div className="absolute inset-0 bg-white shadow-2xl p-3 border border-brand-gold/10 rounded-t-full z-10">
                  <img 
-                   src="https://images.unsplash.com/photo-1574681434317-09f1da6f61dc?auto=format&fit=crop&q=80&w=800" 
+                   src="" 
                    alt="Heritage Craftsmanship" 
                    className="w-full h-full object-cover rounded-t-full"
                  />

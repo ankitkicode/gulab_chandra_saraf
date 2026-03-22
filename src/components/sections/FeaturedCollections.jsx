@@ -15,7 +15,7 @@ const collections = [
   { 
     title: "Diamond Extravaganza", 
     desc: "Modern brilliance for the contemporary woman.", 
-    img: "https://images.unsplash.com/photo-1515562141207-7a8ea33b3762?auto=format&fit=crop&q=80&w=600" 
+    img: "https://www.gautambanerjee.in/cdn/shop/products/B079_DiamondExtravaganza_01.jpg?v=1629287434" 
   }
 ];
 

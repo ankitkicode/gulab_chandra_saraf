@@ -30,7 +30,7 @@ const ProductDetails = () => {
         {/* Back Button */}
         <Link 
           to="/collections" 
-          className="inline-flex items-center gap-2 font-sans text-xs tracking-widest uppercase text-brand-brown-light hover:text-brand-gold transition-colors mb-8"
+          className="inline-flex items-center gap-2 font-sans text-xs tracking-widest uppercase text-brand-brown-light hover:text-brand-gold transition-colors my-5"
         >
           <FontAwesomeIcon icon={faArrowLeft} /> Back to Collections
         </Link>
